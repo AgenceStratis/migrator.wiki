@@ -1,40 +1,70 @@
 `processors` are integrated functions that can change values of your data
 
-#### Common
+##### Set
+Set the value of this column to a new one
+```yaml
+- set: Hello
+```
 
-<table>
-<tr><td>mixed</td><td>set</td><td>Set the value to a new one</td></tr>
-<tr><td>mixed</td><td>copy</td><td>Copy a column value to another</td></tr>
-</table>
+##### Copy
+Copy a column value
+```yaml
+- copy: text
+```
 
+##### Upper, Lower and Camel Case
+Change content case
+```yaml
+- upper_case
+- lower_case
+- camel_case
+```
 
-#### String
+##### Replace
+Replace a string by another
+```yaml
+- replace: ['é', 'e']
+```
 
-<table>
-<tr><td>string</td><td>upper_case</td><td>Set a string to upper case</td></tr>
-<tr><td>string</td><td>lower_case</td><td>Set a string to lower case</td></tr>
-<tr><td>string</td><td>replace</td><td>Replace a pattern by another</td></tr>
-<tr><td>string</td><td>html_entity_decode</td><td>Replace html entities by readable characters</td></tr>
-<tr><td>string</td><td>strip_tags</td><td>Removes HTML tags</td></tr>
-<tr><td>array</td><td>split</td><td>Explodes a string to an array</td></tr>
-</table>
+##### Replace
+Replace a string by another
+```yaml
+- replace: ['é', 'e']
+```
 
+##### HTML Entities
+Decode HTML entities like `&nbsp;`
+```yaml
+- html_entity_decode
+```
 
-#### Numeric
+##### Strip Tags
+Remove HTML tags like `<br>`
+```yaml
+- strip_tags
+```
 
-<table>
-<tr><td>number</td><td>add</td><td>Add a value</td></tr>
-<tr><td>number</td><td>sub</td><td>Sub a value</td></tr>
-<tr><td>number</td><td>mult</td><td>Multiply by a value</td></tr>
-<tr><td>number</td><td>div</td><td>Divide by a value (cannot equal 0)</td></tr>
-<tr><td>number</td><td>mod</td><td>Modulo by a value</td></tr>
-</table>
+##### Split and Join
+Split a string into an array or join an array to a string<br>
+Be careful, if your data contains arrays when passed to the Writer, it may cause problems!
+```yaml
+- split: '-'
+- join: '/'
+```
 
+##### Math
+A set of math functions
+```yaml
+- add: 10
+- sub: 5.2
+- mult: 0.2
+- div: 20
+- mod: 50
+```
 
-#### Array
-
-<table>
-<tr><td>mixed</td><td>first</td><td>Get the first item</td></tr>
-<tr><td>mixed</td><td>last</td><td>Get the last item</td></tr>
-<tr><td>string</td><td>join</td><td>Join values with a custom delimiter</td></tr>
-</table>
+##### Array Elements
+Get array element
+```yaml
+- first
+- last
+```
