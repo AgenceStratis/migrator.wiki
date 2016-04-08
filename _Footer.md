@@ -1,1 +1,1 @@
-Powered by [Stratis](http://www.stratis.fr/) &copy; 2016
+Powered by [Stratis](http://www.stratis.fr/) - 2016
