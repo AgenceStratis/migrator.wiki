@@ -23,12 +23,11 @@ use Stratis\Component\Migrator\Task\DefaultTask;
 class TestTask extends DefaultTask
 {
     /**
-     * TestTask constructor.
      * @param Configuration $config
      */
     public function main(Configuration $config)
     {
-        parent::__construct($config);
+        // Whatever you want
     }
 }
 ```
