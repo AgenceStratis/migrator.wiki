@@ -1,1 +1,1 @@
-(c) Stratis 2016
+Stratis &copy; 2016
