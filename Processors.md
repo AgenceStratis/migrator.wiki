@@ -26,12 +26,6 @@ Replace a string by another
 - replace: ['é', 'e']
 ```
 
-##### Replace
-Replace a string by another
-```yaml
-- replace: ['é', 'e']
-```
-
 ##### HTML Entities
 Decode HTML entities like `&nbsp;`
 ```yaml
