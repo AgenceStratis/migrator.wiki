@@ -1,3 +1,5 @@
+`source` or `sources` define input files and data to read
+
 ### JSON
 
 ###### Options
