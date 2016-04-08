@@ -1,1 +1,1 @@
-Stratis &copy; 2016
+[Stratis](http://www.stratis.fr/) &copy; 2016
